@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="Cafe Eight Thirty 830 social share image">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f7efe5" />
+      <stop offset="100%" stop-color="#ead8c0" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)" />
+  <circle cx="1030" cy="120" r="140" fill="#ffffff" fill-opacity="0.4" />
+  <circle cx="160" cy="530" r="170" fill="#ffffff" fill-opacity="0.22" />
+  <g transform="translate(115 75)" fill="#1d1d1f">
+    <path d="M180 410V260c0-99.411 80.589-180 180-180s180 80.589 180 180v150h-24V260c0-86.157-69.843-156-156-156s-156 69.843-156 156v150z" />
+    <text x="360" y="190" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="56" font-weight="700" letter-spacing="12">CAFE</text>
+    <text x="360" y="270" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="56" font-weight="700" letter-spacing="12">EIGHT</text>
+    <text x="360" y="350" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="56" font-weight="700" letter-spacing="12">THIRTY</text>
+    <text x="360" y="775" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="250" font-weight="700" letter-spacing="6">830</text>
+  </g>
+  <text x="675" y="220" fill="#2f1d18" font-family="Arial, Helvetica, sans-serif" font-size="66" font-weight="700">
+    Cozy Coffee Spot in Boracay
+  </text>
+  <text x="675" y="305" fill="#4b2e24" font-family="Arial, Helvetica, sans-serif" font-size="34">
+    Handcrafted coffee, desserts, snacks, and
+  </text>
+  <text x="675" y="350" fill="#4b2e24" font-family="Arial, Helvetica, sans-serif" font-size="34">
+    a warm free Wi-Fi friendly cafe atmosphere.
+  </text>
+  <text x="675" y="460" fill="#6f4e37" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" letter-spacing="3">
+    ROBINSONS PLACE BORACAY STATION B
+  </text>
+</svg>

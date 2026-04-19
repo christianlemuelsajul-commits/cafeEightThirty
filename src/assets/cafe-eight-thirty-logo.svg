@@ -1,0 +1,56 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 720 900"
+  role="img"
+  aria-labelledby="logoTitle"
+  shape-rendering="geometricPrecision"
+>
+  <title id="logoTitle">Cafe Eight Thirty 830</title>
+  <g fill="#1d1d1f">
+    <path d="M180 410V260c0-99.411 80.589-180 180-180s180 80.589 180 180v150h-24V260c0-86.157-69.843-156-156-156s-156 69.843-156 156v150z" />
+    <text
+      x="360"
+      y="190"
+      text-anchor="middle"
+      font-family="Arial, Helvetica, sans-serif"
+      font-size="58"
+      font-weight="700"
+      letter-spacing="10"
+    >
+      CAFE
+    </text>
+    <text
+      x="360"
+      y="270"
+      text-anchor="middle"
+      font-family="Arial, Helvetica, sans-serif"
+      font-size="58"
+      font-weight="700"
+      letter-spacing="10"
+    >
+      EIGHT
+    </text>
+    <text
+      x="360"
+      y="350"
+      text-anchor="middle"
+      font-family="Arial, Helvetica, sans-serif"
+      font-size="58"
+      font-weight="700"
+      letter-spacing="10"
+    >
+      THIRTY
+    </text>
+    <text
+      x="360"
+      y="775"
+      text-anchor="middle"
+      font-family="Arial, Helvetica, sans-serif"
+      font-size="258"
+      font-weight="700"
+      letter-spacing="4"
+    >
+      830
+    </text>
+  </g>
+</svg>
